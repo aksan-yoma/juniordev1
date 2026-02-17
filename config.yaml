@@ -1,0 +1,8 @@
+server:
+  port: "8080"
+  host: "0.0.0.0"
+
+database:
+  driver: "sqlite"
+  dbname: "products.db"
+  loglevel: 4  # Info level (1=Silent, 2=Error, 3=Warn, 4=Info)
